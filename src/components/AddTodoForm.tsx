@@ -15,7 +15,7 @@ export default function AddTodoForm({ onSubmit }: AddTodoForm) {
     }
 
   return (
-    <form className="w-full px-180 flex grow" onSubmit={handleSubmit}>
+    <form className="w-full max-w-lg mx-auto flex" onSubmit={handleSubmit}>
       <input
         value={input}
         onChange={(e) => setInput(e.target.value)}
